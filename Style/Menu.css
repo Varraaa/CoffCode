@@ -1,0 +1,359 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.icon_responsive {
+    font-size: 28px;
+    display: none;
+
+}
+
+.nav_links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.hidden {
+    display: none;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    background: linear-gradient(to right, #e3e9f1, #f0f2f6);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background: #2c2c2c;
+    color: white;
+    display: flex;
+    /* display: flex agar sejajar */
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 35px;
+    position: sticky;
+    top: 0;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+header {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.spanduk2 img {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+
+.logo {
+    width: 99px;
+    height: auto;
+
+}
+
+nav a {
+    color: #898787;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+    padding: 0px;
+    margin: 0 12px;
+    position: relative;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+nav a::before {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: #ffffff;
+    transition: all .5s;
+}
+
+nav a:hover::before {
+    width: 100%;
+}
+
+.spanduk2 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.OurMenu {
+    background: linear-gradient(to right, #c7d0d2, #f0f1f3);
+    padding: 80px 20px;
+    /* 80 jarak atas dan bawah, 20 jarak kanan dan kiri */
+
+}
+
+.judulmenu {
+    padding: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    font-size: 70px;
+    margin-top: -70px;
+}
+
+.kategori {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 35px;
+    margin-top: -70px;
+}
+
+.menus {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    flex-wrap: wrap;
+}
+
+.menu_kotak {
+    width: 200px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 10px 10px 40px;
+    transition: transform 0.2s;
+}
+
+.menu_kotak img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.menu_kotak:hover {
+    transform: scale(1.05);
+}
+
+.kopi {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 20px;
+}
+
+.harga {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 20px;
+
+}
+
+.kategorihot {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 35px;
+    margin-top: 70px;
+}
+
+.kategoriside {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 35px;
+    margin-top: 70px;
+
+}
+
+
+
+/* footer */
+
+.footer {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    padding: 50px 20px 20px;
+    /* 50px atas, 20px kiri dan kanan, 20px bawah */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.footer_contain {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    /* menjadi papisah */
+    gap: 35px;
+    max-width: 1350px;
+    /* lebar maksimal/ */
+    margin: auto;
+}
+
+.footer h2 {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.footer p {
+    font-size: 15px;
+}
+
+.bagian_navbar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.bagian_navbar ul li {
+    margin: 8px 0;
+    /*atas bawah 8, kanan kiri 0 */
+}
+
+.bagian_navbar ul li a {
+    text-decoration: none;
+    color: #ddd;
+    transition: color 0.2s;
+}
+
+.bagian_navbar ul li a:hover {
+    color: #fff;
+}
+
+.logo_medsos_footer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    /* jarak antar logo */
+    margin-top: -20px;
+    margin-right: 96px;
+}
+
+.logo_medsos_footer img {
+    width: 70px;
+    /* atur lebar */
+    height: 100px;
+    /* atur tinggi */
+}
+
+.logo_medsos_footer img:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+
+.bawahan {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    /* garis bawahan, 1 px agar tipis */
+    margin-top: 20px;
+    padding-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+/* MOBILE */
+/* lebar untuk mobile = 768px   
+width = lebar
+height = tinggi */
+/* INI UNTUK ICON NAVBAR */
+@media only screen and (max-width : 768px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    .icon_responsive {
+        display: flex;
+        cursor: pointer;
+        font-size: 32px;
+    }
+
+    .nav_links {
+        flex-direction: column;
+        width: 100%;
+        background: #2c2c2c;
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height 0.5s ease;
+    }
+
+    .nav_links a {
+        padding: 15px 0;
+        text-align: center;
+        color: #ddd;
+
+    }
+
+    .nav_links a:hover {
+        color: #fff;
+    }
+
+    .nav_links.active {
+        max-height: 400px;
+    }
+
+}
+
+/* INI UNTUK SEMUA ELEMEN DI HTML */
+@media only screen and (max-width : 768px) {
+    .judulmenu {
+        font-size: 35px;
+    }
+
+    .kategori {
+        margin-top: -40px;
+        font-size: 25px;
+    }
+
+    .kategorihot {
+        margin-top: 70px;
+        font-size: 25px;
+    }
+
+    .kategoriside {
+        margin-top: 70px;
+        font-size: 25px;
+    }
+
+    .footer_contain {
+        margin-top: -150px;
+
+    }
+
+    .bawahan {
+        font-size: 10px;
+    }
+
+    .bagian_brand {
+        margin-top: 110px;
+        padding-left: 50px;
+    }
+
+    .bagian_navbar {
+        margin-top: 100px;
+        margin-left: 100px;
+    }
+
+    .bagian_contact {
+        margin-top: -30px;
+        font-size: 14px;
+        padding-left: 50px;
+    }
+
+    .bagian_sosmed {
+        margin-top: -32px;
+        font-size: 14px;
+        margin-left: 100px;
+    }
+
+    .logo_medsos_footer {
+        margin-left: -60px;
+    }
+}

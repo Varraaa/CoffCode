@@ -1,0 +1,446 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.icon_responsive {
+    font-size: 28px;
+    display: none;
+
+}
+
+.nav_links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.hidden {
+    display: none;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    background: linear-gradient(to right, #e3e9f1, #f0f2f6);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background: #2c2c2c;
+    color: white;
+    display: flex;
+    /* display: flex agar sejajar */
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 35px;
+    position: sticky;
+    top: 0;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+header {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.spanduk2 img {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.logo {
+    width: 99px;
+    height: auto;
+
+}
+
+nav a {
+    color: #898787;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+    padding: 0px;
+    margin: 0 12px;
+    position: relative;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+nav a::before {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: #ffffff;
+    transition: all .5s;
+}
+
+nav a:hover::before {
+    width: 100%;
+}
+
+.spanduk2 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.contact {
+    height: 1350px;
+    background: linear-gradient(to right, #16222a, #3a6073);
+    color: white;
+    padding: 20px 0px;
+    padding-bottom: 40px;
+}
+
+.judulkontak {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    font-size: 70px;
+    margin-top: 20px;
+
+}
+
+.contact_badan {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 100px;
+}
+
+.kontakinfo {
+    margin-top: -150px;
+    font-size: 25px;
+}
+
+.tempat {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -60px;
+    padding-right: 10px;
+}
+
+.tempat img {
+    border-radius: 25px;
+    width: 400px;
+    height: auto;
+    display: block;
+}
+
+
+/* PESAN MESSAGE */
+.message {
+    background: linear-gradient(to right, #16222a, #3a6073);
+    color: #ecdede;
+    padding: 20px;
+    border-radius: 20px;
+    width: 480px;
+    height: 520px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    margin-left: 500px;
+    margin-top: 50px
+}
+
+.input_message {
+    width: 430px;
+}
+
+.judul_message {
+    margin-top: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+    text-align: center;
+}
+
+.ajakan {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    text-align: center;
+}
+
+.message input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 14px;
+}
+
+input,
+textarea {
+    background: #2c2c2c;
+    /* abu gelap */
+}
+
+textarea {
+    border: none;
+    color: #fff;
+    margin-left: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    width: 101%;
+    height: 150px;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 15px;
+    resize: none;
+    /* agar user nggak bisa ubah ukuran manual */
+}
+
+button {
+    margin-top: 15px;
+    background: #9b5eff;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 106%;
+    margin-left: 16px;
+
+}
+
+
+
+/* footer */
+
+.footer {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    padding: 50px 20px 20px;
+    /* 50px atas, 20px kiri dan kanan, 20px bawah */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.footer_contain {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    /* menjadi papisah */
+    gap: 35px;
+    max-width: 1350px;
+    /* lebar maksimal/ */
+    margin: auto;
+}
+
+.footer h2 {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.footer p {
+    font-size: 15px;
+}
+
+.bagian_navbar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.bagian_navbar ul li {
+    margin: 8px 0;
+    /*atas bawah 8, kanan kiri 0 */
+}
+
+.bagian_navbar ul li a {
+    text-decoration: none;
+    color: #ddd;
+    transition: color 0.2s;
+}
+
+.bagian_navbar ul li a:hover {
+    color: #fff;
+}
+
+.logo_medsos_footer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    /* jarak antar logo */
+    margin-top: -20px;
+    margin-right: 96px;
+}
+
+.logo_medsos_footer img {
+    width: 70px;
+    /* atur lebar */
+    height: 100px;
+    /* atur tinggi */
+}
+
+.logo_medsos_footer img:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+
+.bawahan {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    /* garis bawahan, 1 px agar tipis */
+    margin-top: 20px;
+    padding-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* MOBILE */
+/* lebar untuk mobile = 768px   
+width = lebar
+height = tinggi */
+/* INI UNTUK ICON NAVBAR */
+@media only screen and (max-width : 768px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    .icon_responsive {
+        display: flex;
+        cursor: pointer;
+        font-size: 32px;
+    }
+
+    .nav_links {
+        flex-direction: column;
+        width: 100%;
+        background: #2c2c2c;
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height 0.5s ease;
+    }
+
+    .nav_links a {
+        padding: 15px 0;
+        text-align: center;
+        color: #ddd;
+
+    }
+
+    .nav_links a:hover {
+        color: #fff;
+    }
+
+    .nav_links.active {
+        max-height: 400px;
+    }
+
+}
+
+/* INI UNTUK SEMUA ELEMEN DI HTML */
+@media only screen and (max-width : 768px) {
+    .judulkontak {
+        font-size: 40px;
+    }
+
+    .contact_badan {
+        padding: 40px 80px;
+    }
+
+    .kontakinfo {
+        margin-top: -80px;
+        font-size: 19px;
+    }
+
+    .tempat {
+        display: flex;
+        justify-content: flex-end;
+        margin-top: -50px;
+        padding-right: 10px;
+    }
+
+    .tempat img {
+        border-radius: 25px;
+        width: 220px;
+        height: auto;
+        display: block;
+    }
+
+    .message {
+        width: 370px;
+        height: 470px;
+        margin-left: 190px;
+    }
+
+    .input_message {
+        width: 430px;
+    }
+
+    .judul_message {
+        font-size: 25px;
+    }
+
+    .ajakan {
+        font-size: 13px;
+    }
+
+    .message input {
+        width: 70%;
+        padding: 10px;
+        margin: 15px;
+        font-size: 12px;
+    }
+
+    textarea {
+        width: 70%;
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    button {
+        font-size: 14px;
+        width: 75%;
+    }
+
+    .footer_contain {
+        margin-top: -150px;
+
+    }
+
+    .bawahan {
+        font-size: 10px;
+    }
+
+    .bagian_brand {
+        margin-top: 110px;
+        padding-left: 50px;
+    }
+
+    .bagian_navbar {
+        margin-top: 100px;
+        margin-left: 100px;
+    }
+
+    .bagian_contact {
+        margin-top: -30px;
+        font-size: 14px;
+        padding-left: 50px;
+    }
+
+    .bagian_sosmed {
+        margin-top: -32px;
+        font-size: 14px;
+        margin-left: 100px;
+    }
+
+    .logo_medsos_footer {
+        margin-left: -60px;
+    }
+}
